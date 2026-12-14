@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.id
+*.pending
+.env*
+*.pem
+*.key
+*.jpg
+*.png
+*.mp4
+*.h264
+*.bin
+*.zip
+.ruff_cache/
